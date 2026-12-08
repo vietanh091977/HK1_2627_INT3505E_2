@@ -1,0 +1,15 @@
+{
+  "id": "evt_01HZX3K9",
+  "type": "payment.paid",
+  "created_at": "2026-12-08T09:30:00Z",
+  "api_version": "2026-12-01",
+  "data": {
+    "payment_id": "pay_8f2a",
+    "order_id": "ord_123",
+    "merchant_id": "mer_42",
+    "amount": 120000,
+    "currency": "VND",
+    "status": "paid",
+    "paid_at": "2026-12-08T09:29:57Z"
+  }
+}
